@@ -76,7 +76,7 @@
 <main>
 
 <h1>Privacy Policy for Kickoff: Road to Pro</h1>
-<p class="updated"><strong>Last updated: November 1, 2026</strong></p>
+<p class="updated"><strong>Last updated: December 3, 2026</strong></p>
 
 <p>
 Larktail ("we", "our", or "us") respects your privacy.
@@ -86,17 +86,22 @@ used, processed, shared, and protected when you use
 </p>
 
 <p>
-The Game does not currently require you to create an account
-or sign in. The name you choose for your in-game football
-player is stored locally and is not intentionally transmitted
-to us or to third-party services.
+The Game does not require you to create an account.
+Signing in to Google Play Games is optional and is used
+only for cloud saves (see Section 5). The name you choose
+for your in-game football player is stored locally and is
+not intentionally transmitted to us, to advertising
+providers, or to analytics services. If you use cloud saves,
+your saved careers, including the player name, are stored
+in your Google Play Games account.
 </p>
 
 <h2>1. Overview of Services and Data Collection</h2>
 
 <p>
 The Game uses third-party services to provide advertisements,
-in-app purchases, optional analytics, and crash reporting.
+in-app purchases, optional cloud saves, optional analytics,
+and crash reporting.
 Some information is processed automatically to provide
 these services, while other data is collected only with
 your consent.
@@ -132,6 +137,12 @@ your consent.
 <td>Advertising privacy preferences and device settings</td>
 </tr>
 <tr>
+<td>Unity Ads (through Google AdMob mediation)</td>
+<td>Unity Technologies</td>
+<td>When advertising services are initialized and when Unity Ads competes for or serves a rewarded or interstitial advertisement</td>
+<td>Advertising privacy preferences and device settings</td>
+</tr>
+<tr>
 <td>Google User Messaging Platform (UMP)</td>
 <td>Google</td>
 <td>When advertising consent requirements are checked</td>
@@ -148,6 +159,12 @@ your consent.
 <td>Google</td>
 <td>During purchases and purchase restoration</td>
 <td>Required for payment processing</td>
+</tr>
+<tr>
+<td>Google Play Games Services (Saved Games)</td>
+<td>Google</td>
+<td>When you are signed in to Google Play Games and your careers are saved to the cloud</td>
+<td>Optional; Google Play Games sign-in</td>
 </tr>
 </tbody>
 </table>
@@ -289,7 +306,7 @@ information previously transmitted to Google.
 See Section 8 for information about data deletion requests.
 </p>
 
-<h2>3. Advertising - Google AdMob and Google UMP</h2>
+<h2>3. Advertising - Google AdMob, Unity Ads, and Google UMP</h2>
 
 <p>
 The Game uses <strong>Google AdMob</strong> to display advertisements.
@@ -309,16 +326,34 @@ breaks in gameplay.
 </ul>
 
 <p>
+Google AdMob uses <strong>mediation</strong> to select the
+advertising network that serves each advertisement.
+In addition to Google's own advertising demand, the Game
+uses <strong>Unity Ads</strong>, provided by Unity Technologies,
+as a mediated advertising network for rewarded and
+interstitial advertisements. Unity Ads is integrated only
+through the Google AdMob mediation adapter; the Game does
+not use a separate Unity Ads or Unity LevelPlay integration.
+The Unity Ads SDK may be initialized together with Google
+AdMob when the Game starts.
+</p>
+
+<p>
 The optional purchases "No Ads" and "Career Bundle"
-remove interstitial advertisements. Optional rewarded
-advertisements remain available.
+remove all advertisements from the Game: interstitial
+advertisements are no longer shown, and in-game benefits
+normally offered for watching a rewarded advertisement are
+granted without showing one. The Game does not request
+advertisements after either purchase is active. The
+advertising consent check and advertising SDK
+initialization may still run when the Game starts.
 </p>
 
 <h3>3.1 Advertising Data</h3>
 
 <p>
-When advertising services are used, Google AdMob may
-automatically collect and process:
+When advertising services are used, Google AdMob and
+Unity Ads may automatically collect and process:
 </p>
 
 <ul>
@@ -331,9 +366,23 @@ automatically collect and process:
 </ul>
 
 <p>
+According to Unity's published disclosures, the Unity Ads
+SDK may collect approximate location, device or other
+identifiers (including the advertising identifier where
+available), personal identifiers used for app functionality,
+purchase history, interactions with advertisements
+(page views and taps within the advertisement itself,
+not during gameplay), app usage times, and app diagnostics.
+Unity Ads does not collect precise location.
+</p>
+
+<p>
 This information may be used for advertisement delivery,
-measurement, reporting, fraud prevention, security,
-and advertising personalization where permitted.
+measurement, reporting, analytics, fraud prevention,
+security, compliance, and advertising personalization
+where permitted. Data collected by Unity Ads is processed
+by Unity Technologies under the Unity Game Player and
+App User Privacy Policy.
 </p>
 
 <h3>3.2 Advertising Consent</h3>
@@ -358,6 +407,17 @@ the <strong>Ad Privacy Settings</strong> option in the Game.
 </p>
 
 <p>
+Google's consent interface records choices using the
+IAB Transparency and Consent Framework (TCF). The Unity Ads
+mediation adapter used by the Game passes these TCF consent
+signals to the Unity Ads SDK, and Unity Ads is listed among
+the advertising partners covered by the consent message.
+The Game does not set any additional GDPR consent values
+for Unity Ads in its own code. U.S. state privacy choices
+are handled as described in Section 3.3.
+</p>
+
+<p>
 Rejecting advertising consent does not necessarily remove
 all advertisements. Depending on applicable law, available
 consent options, and Google's advertising policies,
@@ -368,6 +428,43 @@ be displayed.
 <p>
 Users may also manage or delete their Android advertising
 identifier through their device's privacy settings.
+</p>
+
+<h3>3.3 United States Privacy Rights</h3>
+
+<p>
+Residents of certain U.S. states may have the right to
+opt out of the sale of personal information or its sharing
+for targeted (cross-context behavioral) advertising.
+We do not sell personal information to anyone in exchange
+for money. However, the disclosure of device identifiers,
+approximate location, and advertising interaction data to
+advertising networks, including Google and Unity Ads, for
+personalized advertising may be considered a "sale" or
+"sharing" under some state laws.
+</p>
+
+<p>
+Where Google presents a U.S. state privacy message in the
+Game, you can opt out, and your choice can be revisited
+through the <strong>Ad Privacy Settings</strong> option.
+Google applies this choice to its own advertising. Because
+Google does not automatically apply it to every mediated
+advertising network, the Game reads the choice recorded by
+Google's consent interface (in the IAB Global Privacy
+Platform format) and passes it to Unity Ads when advertising
+services start and whenever you change your privacy
+settings. If you opt out, Unity Ads is instructed not to use
+your data for targeted advertising. If no U.S. state choice
+is recorded, the Game does not send a choice to Unity Ads.
+</p>
+
+<p>
+You can also enable "Delete advertising ID" or
+"Opt out of Ads Personalization" in your Android settings,
+exercise your rights with Unity directly as described in the
+Unity Game Player and App User Privacy Policy, or contact us
+using the details in Section 8.
 </p>
 
 <h2>4. In-App Purchases - Google Play Billing and Unity IAP</h2>
@@ -471,7 +568,7 @@ Voluntary developer support purchases may be consumed
 after successful processing so they can be purchased again.
 </p>
 
-<h2>5. Local Game Data and Android Backup</h2>
+<h2>5. Local Game Data, Cloud Saves, and Android Backup</h2>
 
 <p>
 Your game careers, gameplay progress, preferences,
@@ -488,8 +585,37 @@ device's Android backup configuration.
 
 <p>
 These backups are managed by Android and Google.
-The Game does not currently provide a separate
-developer-operated cloud account or cloud-save server.
+</p>
+
+<h3>5.1 Cloud Saves - Google Play Games</h3>
+
+<p>
+The Game can save your careers to the cloud using
+<strong>Google Play Games Services (Saved Games)</strong>.
+When you start the Game, it attempts to sign in to Google
+Play Games automatically without showing a prompt; you can
+also sign in from the Game's career screen. Cloud saves
+are used only while you are signed in.
+</p>
+
+<p>
+While you are signed in, the Game periodically uploads
+compressed copies of your career saves, together with a
+short description containing the player name and season,
+as well as your in-game achievements and hall of fame
+records. These saves may contain all career data,
+including the in-game player name you chose.
+The Game reads your Google Play Games display name
+only to show which account is connected.
+</p>
+
+<p>
+Cloud saves are stored by Google in your Google Play Games
+account and are not accessible to us. The Game does not
+use a separate developer-operated cloud account or
+cloud-save server. Deleting a career in the Game removes
+its local copies; cloud copies stored in Google Play Games
+can be removed through Google Play Games account settings.
 </p>
 
 <p>
@@ -509,6 +635,7 @@ may be used to:
 <ul>
 <li>Operate and maintain the Game and its features;</li>
 <li>Process purchases and restore purchased features;</li>
+<li>Save and restore careers through optional cloud saves;</li>
 <li>Deliver and measure advertisements;</li>
 <li>Prevent fraudulent transactions and advertising abuse;</li>
 <li>Provide optional usage analytics when enabled;</li>
@@ -518,7 +645,13 @@ may be used to:
 </ul>
 
 <p>
-We do not sell personal information.
+We do not sell personal information for money.
+However, as explained in Section 3.3, providing device
+identifiers and advertising data to advertising networks
+for personalized advertising may be considered a "sale"
+or "sharing" of personal information under certain U.S.
+state privacy laws. Section 3.3 describes how you can
+opt out.
 </p>
 
 <h2>7. Third-Party Services, Data Sharing, and Security</h2>
@@ -526,7 +659,7 @@ We do not sell personal information.
 <p>
 The Game relies on external service providers for
 advertising, analytics, crash reporting, purchase
-processing, and certain platform functions.
+processing, cloud saves, and certain platform functions.
 </p>
 
 <p>
@@ -537,8 +670,27 @@ These providers include:
 <li>Google - Google AdMob and Google UMP;</li>
 <li>Google - Firebase Analytics and Firebase Crashlytics;</li>
 <li>Google - Google Play Billing and Android platform services;</li>
+<li>Google - Google Play Games Services (Saved Games);</li>
+<li>Unity Technologies - Unity Ads, as an advertising network mediated through Google AdMob;</li>
 <li>Unity Technologies - Unity In-App Purchasing and related purchase telemetry.</li>
 </ul>
+
+<p>
+Advertising data is shared with the advertising network
+that participates in serving an advertisement. When Unity
+Ads participates through AdMob mediation, information
+described in Section 3.1 is transmitted from your device
+to Unity Technologies, which processes it as described
+in its own privacy policy.
+</p>
+
+<p>
+Google and Unity Technologies are based in the United
+States and may process information in the United States
+and other countries where they or their service providers
+operate. Such transfers are subject to the safeguards
+described in their respective privacy policies.
+</p>
 
 <p>
 Depending on the service, relevant information may
@@ -579,6 +731,17 @@ retained under Firebase's applicable retention policies.
 <strong>Google AdMob:</strong> advertising-related
 data is retained according to Google's applicable
 policies and settings.
+</li>
+<li>
+<strong>Unity Ads:</strong> advertising-related data
+is retained according to Unity's applicable privacy
+policy and data handling practices. Unity Ads provides
+a way to request deletion of data it has collected.
+</li>
+<li>
+<strong>Google Play Games cloud saves:</strong> remain
+in your Google Play Games account until deleted through
+Google Play Games or your Google account settings.
 </li>
 <li>
 <strong>Unity IAP:</strong> purchase and related
@@ -640,6 +803,9 @@ that should be removed, please contact us.
 </p>
 
 <p>
+Because the Game is not directed at children, its
+advertising requests are not marked as child-directed,
+and the Game does not ask for or store a user's age.
 Advertising and data collection practices are subject
 to applicable child privacy laws and Google Play policies.
 </p>
@@ -670,6 +836,11 @@ Firebase Privacy and Security
 <li>
 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">
 Unity Game Player and App User Privacy Policy
+</a>
+</li>
+<li>
+<a href="https://docs.unity.com/en-us/grow/ads/privacy/google-data-safety" target="_blank" rel="noopener noreferrer">
+Unity Ads Data Collection Disclosures
 </a>
 </li>
 <li>
